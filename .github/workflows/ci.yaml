@@ -1,6 +1,6 @@
 name: CI Checks & Build
 
-on: [push, pull_request, pull_request_target]
+on: [push, pull_request]
 
 jobs:
   flake8:
